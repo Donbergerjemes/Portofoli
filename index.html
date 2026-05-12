@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don-Berger · Portfolio & Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-inner">
+            <span class="name">Don-Berger</span>
+            <nav>
+                <a href="#work">Work</a>
+                <a href="#resume">Resume</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+        
+        <!-- HERO SECTION with PHOTO (CENTERED) -->
+        <section class="hero">
+            <div class="hero-photo">
+                <div class="photo-frame" id="photoBox">
+                    <img src="image.jpg" alt="Don-Berger">
+                </div>
+                <p class="photo-note">Don-Berger</p>
+            </div>
+            <div class="hero-text">
+                <h1>I build things <br>for the web.</h1>
+                <p>Computer engineer student based in Karabuk University | Machine Learning | Hardware engineering enthusiast</p>
+                <div class="links">
+                    <a href="#work">View work →</a>
+                    <a href="#" id="downloadResume">Download resume (PDF)</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME URL BLOCK (Lab requirement) -->
+        <div class="url-block">
+            <span>🔗 Resume URL :</span>
+            <input type="text" id="resumeUrl" value="https://github.com/Donbergerjemes" readonly>
+        </div>
+
+        <!-- WORK SECTION -->
+        <section id="work" class="work">
+            <h2>Selected work</h2>
+            
+            <div class="job">
+                <div class="job-header">
+                    <h3>Final project on FPGA acceleration @ Karabuk</h3>
+                    <span>2025 — now</span>
+                </div>
+                <p>Built an FPGA acceleration for real time image analysis.</p>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <h3>Full-stack @ IBP</h3>
+                    <span>2024 — 2025</span>
+                </div>
+                <p>Built a full stack app for hotel management system.</p>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <h3>Front-end intern @ RedBean</h3>
+                    <span>2019 — 2020</span>
+                </div>
+                <p>First commercial experience. Built component libraries and fixed accessibility issues.</p>
+            </div>
+        </section>
+
+        <!-- RESUME SECTION -->
+        <section id="resume" class="resume-section">
+            <h2>Resume</h2>
+            
+            <div class="resume-block">
+                <h3>Tech skills</h3>
+                <div class="skill-list">
+                    <span>JavaScript / TS</span>
+                    <span>React / Next</span>
+                    <span>Node / Express</span>
+                    <span>Python / Flask</span>
+                    <span>PHP</span>
+                    <span>SQL</span>
+                    <span>Git / CI</span>
+                    <span>Docker</span>
+                    <span>AWS</span>
+                </div>
+            </div>
+
+            <div class="resume-block">
+                <h3>Education</h3>
+                <p><strong>BSc Computer Engineering</strong> — Karabuk University (2022-2026)</p>
+                <p><strong>Web Dev Bootcamp</strong> — General Assembly (2018)</p>
+            </div>
+
+            <div class="resume-block">
+                <h3>Certificates</h3>
+                <p>AWS Cloud Practitioner · MongoDB Certified · Scrum Master</p>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION with URL field -->
+        <section id="contact" class="contact">
+            <h2>Contact</h2>
+            <form id="contactForm">
+                <input type="text" name="name" id="contactName" placeholder="Your name" required>
+                <input type="email" name="email" id="contactEmail" placeholder="Email" required>
+                <input type="url" name="resume_url" id="formResumeUrl" placeholder="Your resume URL" required>
+                <textarea rows="4" name="message" id="contactMessage" placeholder="Tell me about your project..."></textarea>
+                <button type="submit">Send →</button>
+            </form>
+            <p class="small">Your resume URL will be saved with your message. (Lab requirement)</p>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2025 Don-Berger · <a href="mailto:Don@b.dev">Don@b.dev</a></p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
